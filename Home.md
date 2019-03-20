@@ -1,5 +1,5 @@
-<div id="privacypolicy" class="mdl-layout__tab-panel is-active"><section class="section--center mdl-grid"><div class="mdl-card mdl-cell mdl-cell--12-col mdl-shadow--2dp"><div class="mdl-card__supporting-text"><div id="privacy_content"><h2>Privacy Policy</h2> <p>  built the Translate 4 in 1 app as a Free app. This SERVICE is provided by
-                     at no cost and is intended for use as is.
+<div id="privacy_content"><h2>Privacy Policy</h2> <p> Tigrina Gaming built the Translate 4 in 1 app as a Free app. This SERVICE is provided by
+                    Tigrina Gaming at no cost and is intended for use as is.
                   </p> <p>This page is used to inform visitors regarding my policies with the collection, use, and disclosure
                     of Personal Information if anyone decided to use my Service.
                   </p> <p>If you choose to use my Service, then you agree to the collection and use of information in
@@ -9,7 +9,7 @@
                   </p> <p>The terms used in this Privacy Policy have the same meanings as in our Terms and Conditions, which is
                     accessible at Translate 4 in 1 unless otherwise defined in this Privacy Policy.
                   </p> <p><strong>Information Collection and Use</strong></p> <p>For a better experience, while using our Service, I may require you to provide us with certain
-                    personally identifiable information, including but not limited to Tigrina Gaming. The information that I request will be retained on your device and is not collected by me in any way.
+                    personally identifiable information. The information that I request will be retained on your device and is not collected by me in any way.
                   </p> <p>The app does use third party services that may collect information used to identify you.</p> <div><p>Link to privacy policy of third party service providers used by the app</p> <ul><li><a href="https://www.google.com/policies/privacy/" target="_blank">Google Play Services</a></li><li><a href="https://support.google.com/admob/answer/6128543?hl=en" target="_blank">AdMob</a></li><li><a href="https://firebase.google.com/policies/analytics" target="_blank">Firebase Analytics</a></li><li><a href="https://www.facebook.com/about/privacy" target="_blank">Facebook</a></li><!----><!----><!----><!----></ul></div> <p><strong>Log Data</strong></p> <p> I want to inform you that whenever you use my Service, in a case of
                     an error in the app I collect data and information (through third party products) on your phone
                     called Log Data. This Log Data may include information such as your device Internet Protocol (“IP”) address,
@@ -43,4 +43,4 @@
                     this page periodically for any changes. I will notify you of any changes by posting
                     the new Privacy Policy on this page. These changes are effective immediately after they are posted on
                     this page.
-                  </p>
+                  </p> </div>
